@@ -1,0 +1,24 @@
+h1{
+    background-color: blueviolet;
+    color: aqua;
+    text-align: center;
+    font-family: cursive;
+    font-size: 100px;
+    font-weight: lighter;
+    border: 5px solid black;
+    border-radius:50px;
+
+    padding: 80px;
+    margin: 10px;
+    background-image: url(image.jpg);
+
+}
+h1:hover{
+    color: chartreuse;
+    background-color: brown;
+
+}
+h1:active{
+    color: blue;
+    background-color: violet;
+}
